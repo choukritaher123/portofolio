@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Portfolio d'Alexandre Dupont – Développeur Web Débutant"/>
+  <title>About — Portfolio</title>
+
+  <!-- Bootstrap  CSS-->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet"/>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+
+  <!-- My CSS file -->
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand" href="#accueil">Choukri<span class="accent-dot">.</span>TH</a>
+
+      <button class="navbar-toggler" type="button"
+              data-bs-toggle="collapse" data-bs-target="#navMenu"
+              aria-controls="navMenu" aria-expanded="false" aria-label="Menu">
+        <i class="bi bi-list nav-toggle-icon"></i>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+        <ul class="navbar-nav gap-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html"  class="active">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="skills.html">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="project.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          
+        </ul>
+      </div>
+    </div>
+  </nav>
+    <section id="about" class="section-alt">
+        <div class="container">
+            <div class = "section-header fade-up">
+                <div class = "accent-line"></div>
+                <h2 class = "section-title">About</h2>
+                <p class = "section-sub">Behind the code</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-bio">
+                    <div class="bio-card">
+                        <h3>Ma Philosophie</h3>
+                        <p>
+                            My adventure in web development began with a simple curiosity: understanding how pixels become tools. Today, I no longer just code, I design experiences.
+                        </p>
+                        <p>
+                            Coming from a technical background, I have developed a particular rigor for the<strong>system logic</strong>. Whether it's to optimize an algorithm in JavaScript or structure an HTML page, I am always looking for the balance between invisible performance and a memorable interface.
+                        </p>
+                        <p>
+                            I firmly believe that good code is one that is readable, maintainable, and above all useful to the end user.
+                        </p>
+                    </div>
+                    <div class="values-grid">
+                        <div class="value-item">
+                            <i class="icon">🎯</i>
+                            <h4>Precision</h4>
+                            <p>The detail makes the difference between a functional site and an exceptional site.</p>
+                        </div>
+                        <div class="value-item">
+                            <i class="icon">📚</i>
+                            <h4>Learning</h4>
+                            <p>The web evolves every day, and my technological monitoring is constant.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-focus">
+                    <div class="focus-card">
+                        <h3>What I do on a daily basis</h3>
+                        <ul class="focus-list">
+                            <li>
+                                <strong>Interface & Design :</strong> Creation of responsive layouts with modern CSS and Bootstrap.
+                            </li>
+                            <li>
+                                <strong>Frontend Logic :</strong> DOM manipulation and dynamic event handling with JavaScript.
+                            </li>
+                            <li>
+                                <strong> Software Architecture :</strong> Reflection on data structure and flow optimization.
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="cta-box">
+                        <p>Want to collaborate on a project?</p>
+                        <a href="contact.html" class="btn-minimal">Let's discuss it →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+  <!--FOOTER-->
+  <footer>
+    <div class="container text-center">
+      <p class="footer-name">Choukri <span>Taher</span></p>
+      <p class="footer-copy">© <span id="currentYear"></span> — All rights reserved</p>
+    </div>
+  </footer>
+
+  <!--  Bootstrap  JS  -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!--  My JavaScript file -->
+  <script src="script.js"></script>
+
+</body>
