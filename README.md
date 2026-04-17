@@ -1,6 +1,6 @@
-# 📁 Portfolio Personnel — Structure du Projet
+#  Personal portfolio — Structure of the project
 
-## Arborescence des fichiers
+## File tree
 
 ```
 portfolio/
@@ -16,7 +16,7 @@ portfolio/
 
 ---
 
-## 📄 Fichiers & rôles
+## Files and roles
 
 | File        | Role                                                                 |
 |-------------|----------------------------------------------------------------------|
@@ -26,7 +26,7 @@ portfolio/
 
 ---
 
-## 🌐 Ressources externes (CDN — aucune installation requise)
+##  External resources
 
 | Ressource         | URL                                                        |
 |-------------------|------------------------------------------------------------|
@@ -37,7 +37,7 @@ portfolio/
 
 ---
 
-## ✏️ How to Customize
+## How to Customize
 
 ### 1. Your Name & Description (index.html)
 Search for `Alexandre Dupont` and replace it with your name.  
