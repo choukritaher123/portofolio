@@ -1,15 +1,12 @@
-/* ─────────────────────────────────────────────
-   1. VARIABLES CSS (palette & typographie)
-───────────────────────────────────────────── */
 :root {
-  --accent:        #e87ac3;       /* Or doux – couleur principale */
+  --accent:        #e87ac3;       /* principal color */
   --accent-glow:   rgba(232, 200, 122, 0.18);
-  --dark:          #0a0a0a;       /* Fond général */
-  --mid:           #1a1a26;       /* Fond alternatif */
-  --card:          #22222e;       /* Fond des cartes */
+  --dark:          #0a0a0a;       /* general fund */
+  --mid:           #1a1a26;       /* alternatif fund */
+  --card:          #22222e;       /* card background */
   --border:        rgba(241, 237, 237, 0.07);
-  --text:          #d4d4e8;       /* Texte principal */
-  --muted:         #7a7a9a;       /* Texte secondaire */
+  --text:          #d4d4e8;       /* principal text */
+  --muted:         #7a7a9a;       /* secondary text */
   --white:         #ffffff;
   --radius:        16px;
   --radius-sm:     10px;

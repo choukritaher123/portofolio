@@ -39,30 +39,14 @@ portfolio/
 
 ## How to Customize
 
-### 1. Your Name & Description (index.html)
-Search for `Alexandre Dupont` and replace it with your name.  
-Modify the description in the `.hero-desc` paragraph.
-
-### 2. Your Photo (index.html)
-Replace the block `<div class="photo-placeholder">...</div>` with:
-```html
-<img src="assets/photo.jpg" alt="Your Name" class="photo-img"/>
-```
-
-### 3. Your Skills (index.html + style.css)
-In each `.skill-card`, modify:
-- The title `<h5>`
-- The description `<p>`
-- The value `data-width="75"` (skill percentage)
-
-### 4. Your Projects (index.html)
+### 1. Your Projects (index.html)
 Modify the `.project-card`: title, description, badges, and link `href`.  
 The `data-tags` are used for filtering: `"html-css"`, `"js"`, `"bootstrap"`.
 
-### 5. Your Contact Information (index.html)
+### 2. Your Contact Information (index.html)
 Update your email, phone number, city, and social media links.
 
-### 6. Colors (style.css)
+### 3. Colors (style.css)
 Everything is controlled via CSS variables in `:root` (line 14):
 ```css
 --accent: #e8c87a;   /* Main color (soft gold) */
