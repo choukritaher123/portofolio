@@ -193,6 +193,4 @@ Triggers the .visible class on .fade-up elements*/
       }
     });
   });
-
-
 }); // end DOMContentLoaded

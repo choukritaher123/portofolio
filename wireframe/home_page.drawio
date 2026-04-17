@@ -1,0 +1,49 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.6 Chrome/144.0.7559.236 Electron/40.8.4 Safari/537.36" version="29.6.6">
+  <diagram name="Page-1" id="ps4ITyhG7PmMtmIRBtml">
+    <mxGraphModel dx="1042" dy="626" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="OxZJAObqdMlth2nwkSVa-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontStyle=1;align=center;" value="NAVBAR" vertex="1">
+          <mxGeometry height="70" width="820" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="OxZJAObqdMlth2nwkSVa-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=center;" value="WELCOME TO MY PORTFOLIO" vertex="1">
+          <mxGeometry height="30" width="200" x="40" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="OxZJAObqdMlth2nwkSVa-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="I AM" vertex="1">
+          <mxGeometry height="60" width="70" x="40" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="OxZJAObqdMlth2nwkSVa-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="NAME" vertex="1">
+          <mxGeometry height="60" width="150" x="40" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="OxZJAObqdMlth2nwkSVa-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" value="PHOTO" vertex="1">
+          <mxGeometry height="280" width="280" x="480" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="OxZJAObqdMlth2nwkSVa-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="PROJECTS" vertex="1">
+          <mxGeometry height="60" width="80" x="490" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="OxZJAObqdMlth2nwkSVa-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="MONTHS OF LEARNING" vertex="1">
+          <mxGeometry height="60" width="120" x="580" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="OxZJAObqdMlth2nwkSVa-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="FUTURE" vertex="1">
+          <mxGeometry height="60" width="50" x="710" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="OxZJAObqdMlth2nwkSVa-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="SMALL DESCRIPTION&amp;nbsp;" vertex="1">
+          <mxGeometry height="60" width="290" x="40" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="OxZJAObqdMlth2nwkSVa-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="WHO AM I" vertex="1">
+          <mxGeometry height="30" width="260" x="40" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="OxZJAObqdMlth2nwkSVa-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="SEE MY PROJECTS" vertex="1">
+          <mxGeometry height="30" width="170" x="40" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="OxZJAObqdMlth2nwkSVa-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="CONTACT" vertex="1">
+          <mxGeometry height="30" width="120" x="220" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="OxZJAObqdMlth2nwkSVa-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="MY SOCIAL MEDIA" vertex="1">
+          <mxGeometry height="60" width="140" x="40" y="830" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

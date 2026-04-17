@@ -1,0 +1,28 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.6.6 Chrome/144.0.7559.236 Electron/40.8.4 Safari/537.36" version="29.6.6">
+  <diagram name="Page-1" id="7jIU9IULTQ8gBOxoeoYD">
+    <mxGraphModel dx="1028" dy="595" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Wo43buUc5-l2d_kEmosv-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="NAVBAR" vertex="1">
+          <mxGeometry height="80" width="820" as="geometry" />
+        </mxCell>
+        <mxCell id="Wo43buUc5-l2d_kEmosv-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="ABOUT" vertex="1">
+          <mxGeometry height="60" width="120" x="40" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="Wo43buUc5-l2d_kEmosv-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="BEHIND THE CODE" vertex="1">
+          <mxGeometry height="20" width="120" x="40" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="Wo43buUc5-l2d_kEmosv-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="MY PHILOSOPHY" vertex="1">
+          <mxGeometry height="340" width="320" x="70" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="Wo43buUc5-l2d_kEmosv-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="WHAT I DO ON A DAILY BASIS" vertex="1">
+          <mxGeometry height="320" width="200" x="550" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="Wo43buUc5-l2d_kEmosv-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="60" width="800" y="650" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
